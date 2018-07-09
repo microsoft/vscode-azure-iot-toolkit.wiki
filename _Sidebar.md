@@ -1,9 +1,9 @@
 - [Home](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki)
     - [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette)
-    - [IoT Hub management](#iot-hub-management)
-        - [Create IoT Hub](#create-iot-hub)
-        - [Select IoT Hub](#select-iot-hub)
-        - [Copy IoT Hub Connection String](#copy-iot-hub-connection-string)
+    - IoT Hub management
+        - [Create IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub)
+        - [Select IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Select-IoT-Hub)
+        - [Copy IoT Hub Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-IoT-Hub-Connection-String)
     - [Device management](#device-management)
         - [Create IoT device](#create-iot-device)
         - [Create Edge device](#create-edge-device)
