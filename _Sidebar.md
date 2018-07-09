@@ -1,24 +1,24 @@
 - [Home](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki)
     - [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette)
-    - IoT Hub management
+    - IoT Hub Management
         - [Create IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub)
         - [Select IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Select-IoT-Hub)
         - [Copy IoT Hub Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-IoT-Hub-Connection-String)
-    - Device management
-        - [Create IoT device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Device)
-        - [Create Edge device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Edge-Device)
-        - [List devices](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Devices)
-        - [Get device info](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Get-Device-Info)
+    - Device Management
+        - [Create IoT Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Device)
+        - [Create Edge Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Edge-Device)
+        - [List Devices](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Devices)
+        - [Get Device Info](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Get-Device-Info)
         - [Copy Device Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Device-Connection-String)
-        - [Delete device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Device)
+        - [Delete Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Device)
     - Interact with Azure IoT Hub
-        - [Send D2C message to IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-D2C-Message-to-IoT-Hub)
-        - [Monitor IoT Hub D2C message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-D2C-Message)
-        - [Send C2D message to device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-C2D-Message-to-Device)
-        - [Monitor IoT Hub C2D message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
+        - [Send D2C Message to IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-D2C-Message-to-IoT-Hub)
+        - [Monitor IoT Hub D2C Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-D2C-Message)
+        - [Send C2D Message to Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-C2D-Message-to-Device)
+        - [Monitor IoT Hub C2D Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
         - [Edit Device Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Device-Twin)
         - [Invoke Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method)
     - Interact with Azure IoT Edge
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
-        - [Create deployment for Edge device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Edge-Device)
+        - [Create Deployment for Edge Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Edge-Device)
         - [Edit Module Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Module-Twin)
