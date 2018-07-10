@@ -1,5 +1,5 @@
 - [Home](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki)
-    - [Quickstart](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart:-Create-and-control-an-IoT-device-connected-to-an-IoT-hub-(.NET))
+    - [Quickstart .NET](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-.NET)
     - [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette)
     - IoT Hub Management
         - [Create IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub)
