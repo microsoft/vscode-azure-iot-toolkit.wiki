@@ -1,4 +1,4 @@
-- [Azure IoT Toolkit](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Azure-IoT-Toolkit)
+- [Home](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Home)
     - [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette)
     - [Quickstart](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart:-Create-and-control-an-IoT-device-connected-to-an-IoT-hub-(.NET))
     - IoT Hub Management
