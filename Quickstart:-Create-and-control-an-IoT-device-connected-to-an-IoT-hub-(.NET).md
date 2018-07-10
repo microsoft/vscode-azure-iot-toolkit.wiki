@@ -21,14 +21,13 @@ Then download the sample C# project from https://github.com/Azure-Samples/azure-
 
 ## Create an IoT hub
 
-The first step is to [create an IoT hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub) in your subscription from VS Code. The IoT hub enables you to ingest high volumes of telemetry into the cloud from many devices. The hub then enables one or more back-end services running in the cloud to read and process that telemetry. You will also need to make a note of it's [connection string](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-IoT-Hub-Connection-String).
+The first step is to [create an IoT hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub) in your subscription from VS Code. The IoT hub enables you to ingest high volumes of telemetry into the cloud from many devices. The hub then enables one or more back-end services running in the cloud to read and process that telemetry.
 
 1. Click **... > Create IoT Hub** at **AZURE IOT HUB DEVICES** tab, or type **Azure IoT Hub: Create IoT Hub** in [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette).
 2. Choose your subscription, resource group, and the closest deploy location to you.
 3. For [Pricing and scale tier](https://azure.microsoft.com/en-us/pricing/details/iot-hub/), select the **F1 - Free** tier if it's still available on your subscription.
 4. Enter the name of your IoT Hub. 
 5. Wait a few minutes until the IoT Hub is created. you can see that your devices status become **No device in ...**.
-6. Click **... > Copy IoT Hub Connection String** at **AZURE IOT HUB DEVICES** tab, the connection string of your current IoT Hub will be copy to your clipboard, which looks like `Hostname=...=`. You will use this **IoT Hub Connection String** later in the quickstart.
 
 ## Register a device
 
