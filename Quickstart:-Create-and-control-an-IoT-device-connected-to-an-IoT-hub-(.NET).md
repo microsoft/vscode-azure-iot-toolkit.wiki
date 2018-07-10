@@ -32,7 +32,7 @@ The first step is to [create an IoT hub](https://github.com/Microsoft/vscode-azu
 
 ## Register a device
 
-A device must [be registered](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Device) with your IoT hub before it can connect. You will also need to make a note of it's [connection string](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Device-Connection-String).
+A device must [be registered](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Device) with your IoT hub before it can connect. You will also need to make a note of its [connection string](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Device-Connection-String).
 
 1. Click **... > Create Device** at **AZURE IOT HUB DEVICES** tab, or type **Azure IoT Hub: Create Device** in [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette).
 2. Enter device ID as `MyDotnetDevice` and press **Enter**.
