@@ -178,7 +178,7 @@ The simulated device application connects to a device-specific endpoint on your 
 
     The following screenshot shows the output as the simulated device application sends telemetry to your IoT hub:
 
-    ![Run the simulated device](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/SimulatedDevice.png)
+    ![Run the simulated device](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/simulateddevice.png)
 
 ## Monitor IoT Hub D2C message in VS Code
 While the device sending telemetry to your IoT hub, it is also possible to [monitor those message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-D2C-Message) in VS Code.
