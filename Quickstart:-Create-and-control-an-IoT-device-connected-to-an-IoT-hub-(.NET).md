@@ -7,7 +7,7 @@ IoT Hub is an Azure service that enables you to ingest high volumes of telemetry
 
 The quickstart also uses a pre-written .NET applications as a simulated device application that responds to direct methods called from a back-end application. To receive the direct method calls, this application connects to a device-specific endpoint on your IoT hub. For other supported programming languages, you can refer to [IoT Hub Documentations](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-control-device-dotnet).
 
-3. The application is written using C#. You need the .NET Core SDK 2.1.0 or greater on your development machine.  You can download the .NET Core SDK for multiple platforms from [.NET](https://www.microsoft.com/net/download/all).
+3. The application is written using C#. You need the .NET Core SDK 2.1.0 or greater on your development machine. You can download the .NET Core SDK for multiple platforms from [.NET](https://www.microsoft.com/net/download/all).
 
 You can verify the current version of C# on your development machine using the following command:
 
@@ -45,123 +45,111 @@ A device must [be registered](https://github.com/Microsoft/vscode-azure-iot-tool
 
 The simulated device application connects to a device-specific endpoint on your IoT hub, sends simulated telemetry, and listens for direct method calls from your hub. In this quickstart, the direct method call from the hub tells the device to change the interval at which it sends telemetry. The simulated device sends an acknowledgement back to your hub after it executes the direct method.
 
-1. In VS Code, open a new folder at your own `FOLDER_PATH` and add 2 new files: 
-    1. simulated-device.csproj
-        ```csproj
-        <Project Sdk="Microsoft.NET.Sdk">
+1. In VS Code, open an empty folder, create a new .Net project and add package reference.
+    ```cmd
+    dotnet new console
+    dotnet add package Microsoft.Azure.Devices.Client --version 1.17.0
+    ```
+2. Open the generated Program.cs, and replace the file content with following code:
 
-        <PropertyGroup>
-            <OutputType>Exe</OutputType>
-            <TargetFramework>netcoreapp2.0</TargetFramework>
-        </PropertyGroup>
+    ```csharp
+    // Copyright (c) Microsoft. All rights reserved.
+    // Licensed under the MIT license. See LICENSE file in the project root for full license information.
 
-        <ItemGroup>
-            <PackageReference Include="Microsoft.Azure.Devices.Client" Version="1.*" />
-        </ItemGroup>
+    // This application uses the Azure IoT Hub device SDK for .NET
+    // For samples see: https://github.com/Azure/azure-iot-sdk-csharp/tree/master/iothub/device/samples
 
-        </Project>
-        ```
-    2. SimulatedDevice.cs
-        ```csharp
-        // Copyright (c) Microsoft. All rights reserved.
-        // Licensed under the MIT license. See LICENSE file in the project root for full license information.
+    using System;
+    using Microsoft.Azure.Devices.Client;
+    using Newtonsoft.Json;
+    using System.Text;
+    using System.Threading.Tasks;
 
-        // This application uses the Azure IoT Hub device SDK for .NET
-        // For samples see: https://github.com/Azure/azure-iot-sdk-csharp/tree/master/iothub/device/samples
-
-        using System;
-        using Microsoft.Azure.Devices.Client;
-        using Newtonsoft.Json;
-        using System.Text;
-        using System.Threading.Tasks;
-
-        namespace simulated_device
+    namespace simulated_device
+    {
+        class SimulatedDevice
         {
-            class SimulatedDevice
+            private static DeviceClient s_deviceClient;
+
+            // The device connection string to authenticate the device with your IoT hub.
+            // Using the Azure CLI:
+            // az iot hub device-identity show-connection-string --hub-name {YourIoTHubName} --device-id MyDotnetDevice --output table
+            private readonly static string s_connectionString = "{Your device connection string here}";
+
+            private static int s_telemetryInterval = 1; // Seconds
+
+            // Handle the direct method call
+            private static Task<MethodResponse> SetTelemetryInterval(MethodRequest methodRequest, object userContext)
             {
-                private static DeviceClient s_deviceClient;
+                var data = Encoding.UTF8.GetString(methodRequest.Data);
 
-                // The device connection string to authenticate the device with your IoT hub.
-                // Using the Azure CLI:
-                // az iot hub device-identity show-connection-string --hub-name {YourIoTHubName} --device-id MyDotnetDevice --output table
-                private readonly static string s_connectionString = "{Your device connection string here}";
-
-                private static int s_telemetryInterval = 1; // Seconds
-
-                // Handle the direct method call
-                private static Task<MethodResponse> SetTelemetryInterval(MethodRequest methodRequest, object userContext)
+                // Check the payload is a single integer value
+                if (Int32.TryParse(data.Replace("\"",""), out s_telemetryInterval))
                 {
-                    var data = Encoding.UTF8.GetString(methodRequest.Data);
+                    Console.ForegroundColor = ConsoleColor.Green;
+                    Console.WriteLine("Telemetry interval set to {0} seconds", data);
+                    Console.ResetColor();
 
-                    // Check the payload is a single integer value
-                    if (Int32.TryParse(data.Replace("\"",""), out s_telemetryInterval))
-                    {
-                        Console.ForegroundColor = ConsoleColor.Green;
-                        Console.WriteLine("Telemetry interval set to {0} seconds", data);
-                        Console.ResetColor();
-
-                        // Acknowlege the direct method call with a 200 success message
-                        string result = "{\"result\":\"Executed direct method: " + methodRequest.Name + "\"}";
-                        return Task.FromResult(new MethodResponse(Encoding.UTF8.GetBytes(result), 200));
-                    }
-                    else
-                    {
-                        // Acknowlege the direct method call with a 400 error message
-                        string result = "{\"result\":\"Invalid parameter\"}";
-                        return Task.FromResult(new MethodResponse(Encoding.UTF8.GetBytes(result), 400));
-                    }
+                    // Acknowlege the direct method call with a 200 success message
+                    string result = "{\"result\":\"Executed direct method: " + methodRequest.Name + "\"}";
+                    return Task.FromResult(new MethodResponse(Encoding.UTF8.GetBytes(result), 200));
                 }
-
-                // Async method to send simulated telemetry
-                private static async void SendDeviceToCloudMessagesAsync()
+                else
                 {
-                    // Initial telemetry values
-                    double minTemperature = 20;
-                    double minHumidity = 60;
-                    Random rand = new Random();
-
-                    while (true)
-                    {
-                        double currentTemperature = minTemperature + rand.NextDouble() * 15;
-                        double currentHumidity = minHumidity + rand.NextDouble() * 20;
-
-                        // Create JSON message
-                        var telemetryDataPoint = new
-                        {
-                            temperature = currentTemperature,
-                            humidity = currentHumidity
-                        };
-                        var messageString = JsonConvert.SerializeObject(telemetryDataPoint);
-                        var message = new Message(Encoding.ASCII.GetBytes(messageString));
-
-                        // Add a custom application property to the message.
-                        // An IoT hub can filter on these properties without access to the message body.
-                        message.Properties.Add("temperatureAlert", (currentTemperature > 30) ? "true" : "false");
-
-                        // Send the tlemetry message
-                        await s_deviceClient.SendEventAsync(message);
-                        Console.WriteLine("{0} > Sending message: {1}", DateTime.Now, messageString);
-
-                        await Task.Delay(s_telemetryInterval * 1000);
-                    }
-                }
-                private static void Main(string[] args)
-                {
-                    Console.WriteLine("IoT Hub Quickstarts - Simulated device. Ctrl-C to exit.\n");
-
-                    // Connect to the IoT hub using the MQTT protocol
-                    s_deviceClient = DeviceClient.CreateFromConnectionString(s_connectionString, TransportType.Mqtt);
-
-                    // Create a handler for the direct method call
-                    s_deviceClient.SetMethodHandlerAsync("SetTelemetryInterval", SetTelemetryInterval, null).Wait();
-                    SendDeviceToCloudMessagesAsync();
-                    Console.ReadLine();
+                    // Acknowlege the direct method call with a 400 error message
+                    string result = "{\"result\":\"Invalid parameter\"}";
+                    return Task.FromResult(new MethodResponse(Encoding.UTF8.GetBytes(result), 400));
                 }
             }
+
+            // Async method to send simulated telemetry
+            private static async void SendDeviceToCloudMessagesAsync()
+            {
+                // Initial telemetry values
+                double minTemperature = 20;
+                double minHumidity = 60;
+                Random rand = new Random();
+
+                while (true)
+                {
+                    double currentTemperature = minTemperature + rand.NextDouble() * 15;
+                    double currentHumidity = minHumidity + rand.NextDouble() * 20;
+
+                    // Create JSON message
+                    var telemetryDataPoint = new
+                    {
+                        temperature = currentTemperature,
+                        humidity = currentHumidity
+                    };
+                    var messageString = JsonConvert.SerializeObject(telemetryDataPoint);
+                    var message = new Message(Encoding.ASCII.GetBytes(messageString));
+
+                    // Add a custom application property to the message.
+                    // An IoT hub can filter on these properties without access to the message body.
+                    message.Properties.Add("temperatureAlert", (currentTemperature > 30) ? "true" : "false");
+
+                    // Send the tlemetry message
+                    await s_deviceClient.SendEventAsync(message);
+                    Console.WriteLine("{0} > Sending message: {1}", DateTime.Now, messageString);
+
+                    await Task.Delay(s_telemetryInterval * 1000);
+                }
+            }
+            private static void Main(string[] args)
+            {
+                Console.WriteLine("IoT Hub Quickstarts - Simulated device. Ctrl-C to exit.\n");
+
+                // Connect to the IoT hub using the MQTT protocol
+                s_deviceClient = DeviceClient.CreateFromConnectionString(s_connectionString, TransportType.Mqtt);
+
+                // Create a handler for the direct method call
+                s_deviceClient.SetMethodHandlerAsync("SetTelemetryInterval", SetTelemetryInterval, null).Wait();
+                SendDeviceToCloudMessagesAsync();
+                Console.ReadLine();
+            }
         }
-
-        ```
-
+    }
+    ```
 2. Replace the value of the `s_connectionString` variable in **SimulatedDevice.cs** with the **Device Connection String** you made a note of previously. Then save your changes to **SimulatedDevice.cs** file.
 
 3. In the terminal window, `cd FOLDER_PATH` and run the following commands to install the required packages for simulated device application:
