@@ -3,7 +3,7 @@
 
 Interact with Azure IoT Hub, IoT Device Management, IoT Edge Management, IoT Hub Code Snippets.
 
-## Quickstart: Create and control an IoT device connected to an IoT hub (.NET)
+## Quickstart: Create and control an IoT device connected to an IoT hub
 You can try our getting started guide for [.NET](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-.NET) and [Node.js](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-Node.js).
 
 ## Resources
