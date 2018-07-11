@@ -151,7 +151,7 @@ The simulated device application connects to a device-specific endpoint on your 
         }
     }
     ```
-2. Replace the value of the `s_connectionString` variable in **SimulatedDevice.cs** with the **Device Connection String** you made a note of previously. Then save your changes to **SimulatedDevice.cs** file.
+2. Replace the value of the `s_connectionString` variable in **Program.cs** with the **Device Connection String** you made a note of previously. Then save your changes to **Program.cs** file.
 
 3. In the terminal window, `cd FOLDER_PATH` and run the following commands to install the required packages for simulated device application:
 
