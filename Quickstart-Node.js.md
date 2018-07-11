@@ -84,6 +84,6 @@ The VS Code IoT Toolkit extension can also connects to the service-side endpoint
 3. Enter the payload `10` as the number of seconds between each telemetry sent.
 4. Results will be shown in **OUTPUT > Azure IoT Toolkit** view, if success, you will see that the D2C message interval have changed.
 
-![invoke res](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/invokeres.png)
+![invoke res](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/nodeinvokeres.png)
 
 ![set interval](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/nodesetinterval.png)
