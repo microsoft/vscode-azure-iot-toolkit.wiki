@@ -1,5 +1,6 @@
 - [Home](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki)
     - [Quickstart .NET](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-.NET)
+    - [Quickstart Node.js](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-Node.js)
     - [Command Palette](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Command-Palette)
     - IoT Hub Management
         - [Create IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-IoT-Hub)
