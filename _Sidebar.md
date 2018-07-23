@@ -22,5 +22,5 @@
         - [Invoke Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method)
     - Interact with Azure IoT Edge
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
-        - [Create Deployment for Edge Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Edge-Device)
+        - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
         - [Edit Module Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Module-Twin)
