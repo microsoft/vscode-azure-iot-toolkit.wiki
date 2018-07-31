@@ -13,6 +13,7 @@
         - [List Devices](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Devices)
         - [Get Device Info](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Get-Device-Info)
         - [Copy Device Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Device-Connection-String)
+        - [Generate SAS Token for Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-SAS-Token-for-Device)
         - [Delete Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Device)
     - Interact with Azure IoT Hub
         - [Send D2C Message to IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-D2C-Message-to-IoT-Hub)
@@ -21,7 +22,6 @@
         - [Monitor IoT Hub C2D Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
         - [Edit Device Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Device-Twin)
         - [Invoke Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method)
-        - [Generate SAS Token for Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-SAS-Token-for-Device)
     - Interact with Azure IoT Edge
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
         - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
