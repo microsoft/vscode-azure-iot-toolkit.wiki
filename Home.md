@@ -7,8 +7,10 @@ You can access our Welcome Page in Visual Studio Code for basic guidance.
 
 ![welcome page](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/welcomepage.png)
 
-## Quickstart: Create and control an IoT device connected to an IoT hub
-You can try our getting started guide for [.NET](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-.NET) and [Node.js](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-Node.js).
+## Quickstarts
+- [Quickly build your Azure IoT application in VS Code with Node.js, Python or REST API](https://blogs.msdn.microsoft.com/iotdev/2018/08/08/quickly-build-your-azure-iot-application-in-vs-code-with-node-js-python-or-rest-api/)
+- [Create and control an IoT device connected to an IoT hub (.NET)](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-.NET)
+- [Create and control an IoT device connected to an IoT hub (Node.js)](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Quickstart-Node.js)
 
 ## Resources
 - [Channel 9 video: Walkthrough of Azure IoT Toolkit extension](https://channel9.msdn.com/Shows/Internet-of-Things-Show/Azure-IoT-Toolkit-extension-for-Visual-Studio-Code)
