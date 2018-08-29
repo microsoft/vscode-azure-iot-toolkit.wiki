@@ -15,6 +15,8 @@
         - [Copy Device Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Device-Connection-String)
         - [Generate SAS Token for Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-SAS-Token-for-Device)
         - [Delete Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Device)
+        - [Create Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Module)
+        - [Delete Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Module)
     - Interact with Azure IoT Hub
         - [Generate Code](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-Code)
         - [Send D2C Message to IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-D2C-Message-to-IoT-Hub)
