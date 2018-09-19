@@ -18,6 +18,7 @@
     - Module management 
         - [Create Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Module)
         - [Edit Module Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Module-Twin)
+        - [Invoke Module Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Module-Direct-Method)
         - [Delete Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Module)
     - Interact with Azure IoT Hub
         - [Generate Code](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-Code)
