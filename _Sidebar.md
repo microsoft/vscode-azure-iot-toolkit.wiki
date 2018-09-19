@@ -26,7 +26,7 @@
         - [Send C2D Message to Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-C2D-Message-to-Device)
         - [Monitor IoT Hub C2D Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
         - [Edit Device Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Device-Twin)
-        - [Invoke Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method)
+        - [Invoke Device Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Device-Direct-Method)
     - Interact with Azure IoT Edge
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
         - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
