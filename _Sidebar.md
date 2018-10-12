@@ -16,9 +16,11 @@
         - [Generate SAS Token for Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-SAS-Token-for-Device)
         - [Delete Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Device)
     - Module management 
+        - [Get Module Info](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Get-Module-Info)
         - [Create Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Module)
         - [Edit Module Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Module-Twin)
         - [Invoke Module Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Module-Direct-Method)
+        - [Copy Module Connection String](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Copy-Module-Connection-String)
         - [Delete Module](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Delete-Module)
     - Interact with Azure IoT Hub
         - [Generate Code](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-Code)
