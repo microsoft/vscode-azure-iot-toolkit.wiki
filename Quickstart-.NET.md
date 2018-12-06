@@ -1,10 +1,10 @@
 ## Create and control an IoT device connected to an IoT hub (.NET)
-IoT Hub is an Azure service that enables you to ingest high volumes of telemetry from your IoT devices into the cloud and manage your devices from the cloud. In this quickstart, you will use Visual Studio IoT Toolkit to create a simulated device connected to your IoT hub and control it with a *direct method*. You can use *direct methods* to remotely change the behavior of a device connected to your IoT hub.
+IoT Hub is an Azure service that enables you to ingest high volumes of telemetry from your IoT devices into the cloud and manage your devices from the cloud. In this quickstart, you will use Visual Studio IoT Hub Toolkit to create a simulated device connected to your IoT hub and control it with a *direct method*. You can use *direct methods* to remotely change the behavior of a device connected to your IoT hub.
 
 ## Prerequisites
 1. Install the Visual Studio Code extension [Azure Account](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account) and sign in. If you don’t have an Azure subscription, create a [free account](https://azure.microsoft.com/free/?WT.mc_id=A261C142F) before you begin.
 
-2. Install the Visual Studio Code extension [Azure IoT Toolkit](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit).
+2. Install the Visual Studio Code extension [Azure IoT Hub Toolkit](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit).
 
 The quickstart also uses a pre-written .NET applications as a simulated device application that responds to direct methods called from a back-end application. To receive the direct method calls, this application connects to a device-specific endpoint on your IoT hub. For other supported programming languages, you can refer to [IoT Hub Documentations](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-control-device-dotnet).
 
@@ -176,13 +176,13 @@ While the device sending telemetry to your IoT hub, it is also possible to [moni
 
 ![start monitor](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/startmonitor.png)
 
-2. The monitored messages will be shown in **OUTPUT > Azure IoT Toolkit** view.
+2. The monitored messages will be shown in **OUTPUT > Azure IoT Hub Toolkit** view.
 3. To stop monitoring, right-click the **OUTPUT** view and select **Stop Monitoring D2C Message**.
 
 ![stop monitor](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/stopmonitor.png)
 
 ## Invoke the direct method
-The VS Code IoT Toolkit extension can also connects to the service-side endpoint on your IoT Hub and [makes direct method calls](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method) to a device through it.
+The VS Code IoT Hub Toolkit extension can also connects to the service-side endpoint on your IoT Hub and [makes direct method calls](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Direct-Method) to a device through it.
 
 1. Right-click your device and select **Invoke Direct Method**.
 
@@ -190,7 +190,7 @@ The VS Code IoT Toolkit extension can also connects to the service-side endpoint
 
 2. Enter the method name `SetTelemetryInterval`.
 3. Enter the payload `10` as the number of seconds between each telemetry sent.
-4. Results will be shown in **OUTPUT > Azure IoT Toolkit** view, if success, you will see that the D2C message interval have changed.
+4. Results will be shown in **OUTPUT > Azure IoT Hub Toolkit** view, if success, you will see that the D2C message interval have changed.
 
 ![invoke res](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/invokeres.png)
 
