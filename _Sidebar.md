@@ -34,4 +34,5 @@
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
         - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
         - [Create Deployment at Scale](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-at-Scale)
+        - [Update Distributed Tracing](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Update-Distributed-Tracing)
 
