@@ -30,9 +30,9 @@
         - [Monitor IoT Hub C2D Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
         - [Edit Device Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Device-Twin)
         - [Invoke Device Direct Method](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Invoke-Device-Direct-Method)
+        - [Update Distributed Tracing](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Update-Distributed-Tracing)
     - Interact with Azure IoT Edge
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
         - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
         - [Create Deployment at Scale](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-at-Scale)
-        - [Update Distributed Tracing](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Update-Distributed-Tracing)
 
