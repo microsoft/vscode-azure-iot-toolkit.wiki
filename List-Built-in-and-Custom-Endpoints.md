@@ -1,0 +1,1 @@
+In Azure IoT Hub explorer, you can see all the built-in and custom endpoints
