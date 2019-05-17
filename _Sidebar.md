@@ -26,7 +26,7 @@
     - Interact with Azure IoT Hub
         - [Generate Code](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Generate-Code)
         - [Send D2C Message to IoT Hub](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-D2C-Message-to-IoT-Hub)
-        - [Monitor IoT Hub D2C Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-D2C-Message)
+        - [Monitor IoT Hub Built in Event Endpoint](https://github.com/microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-Built-in-Event-Endpoint)
         - [Send C2D Message to Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Send-C2D-Message-to-Device)
         - [Monitor IoT Hub C2D Message](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Monitor-IoT-Hub-C2D-message)
         - [Edit Device Twin](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Edit-Device-Twin)
