@@ -36,4 +36,6 @@
         - [List Edge Modules](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/List-Edge-Modules)
         - [Create Deployment for Single Device](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-for-Single-Device)
         - [Create Deployment at Scale](https://github.com/Microsoft/vscode-azure-iot-toolkit/wiki/Create-Deployment-at-Scale)
-
+    - Endpoints management
+        - [List Built-in and Custom Endpoints](https://github.com/microsoft/vscode-azure-iot-toolkit/wiki/List-Built-in-and-Custom-Endpoints)
+        - [Monitor Custom Event Hub Endpoint](https://github.com/microsoft/vscode-azure-iot-toolkit/wiki/Monitor-Custom-Event-Hub-Endpoint)
