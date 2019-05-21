@@ -5,3 +5,10 @@ Right-click your device and select **Start Monitoring Built-in Event Endpoint**,
 To stop monitoring, right-click the **OUTPUT** view and select **Stop Monitoring Built-in Event Endpoint**.
 
 ![monitor d2c](https://raw.githubusercontent.com/wiki/Microsoft/vscode-azure-iot-toolkit/images/monitord2c.gif)
+
+Use below setting to show verbose info when monitoring messages:
+```json
+{
+    "azure-iot-toolkit.showVerboseMessage": true
+}
+```
